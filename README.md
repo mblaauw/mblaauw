@@ -5,14 +5,19 @@
   <img alt="Michel Blaauw — I took an IT job in 1992. Apparently, I liked it." src="./art/light.png" width="100%">
 </picture>
 
-I’m Michel. I studied food technology and microbiology. These days I build data science and AI infrastructure for Dutch Defence.
+I studied food technology and microbiology. These days I build data science and AI infrastructure for Dutch Defence.
 
 My favourite debugging question goes all the way back to the lab. **Can we reproduce it?**
 
-### Three things you can try
+### Try it, then read the code
 
-- [Rewind a forecast](https://michel.blaauw.fyi/hindsight/). Keep Friday’s correction out of Tuesday’s backtest. [Alpha-Lake](https://github.com/mblaauw/alpha-lake)
-- [Rerank my shortlist](https://michel.blaauw.fyi/jobcraft/). Convince my own algorithm I’d rather write code than run IT. [Jobcraft](https://github.com/mblaauw/jobcraft)
-- [Print my badge](https://michel.blaauw.fyi/handover/). An AI agent fixed my surname. Or so it says. [ORBIT](https://github.com/opsifyhq/orbit)
+**[Can both numbers be right?](https://michel.blaauw.fyi/hindsight/)** A company corrects its profit to €6m. Five minutes later my backtest still sees €8m.<br>
+[Alpha-Lake · Two tests for look-ahead bias](https://github.com/mblaauw/alpha-lake/blob/46322b14be931f4c5f83457476807dcac0b9d9f0/tests/boundary/test_bitemporal_visibility.py#L69-L80)
 
-[All seven interactive stories](https://michel.blaauw.fyi/#work) · [Get in touch](https://michel.blaauw.fyi/#contact)
+**[Would you approve the restart?](https://michel.blaauw.fyi/agents/)** The AI agent found an unresponsive server. Two jobs might still be running.<br>
+[ORBIT · Follow the approval rules in Rust](https://github.com/opsifyhq/orbit/blob/c51d6cd2708b2f653b242d8cb595cb390de9ae84/crates/orbit-domain/src/tool_policy.rs#L210-L259)
+
+**[Can you talk my algorithm out of promoting me?](https://michel.blaauw.fyi/jobcraft/)** It wants me to be Head of IT. I’d rather write code.<br>
+[Jobcraft · See where my vote wins](https://github.com/mblaauw/jobcraft/blob/144cf030df55834bf7d17d387bc54628f9a93331/app/scoring/weights.py#L35-L57)
+
+[All ten interactive stories](https://michel.blaauw.fyi/#work) · [Get in touch](https://michel.blaauw.fyi/#contact)
